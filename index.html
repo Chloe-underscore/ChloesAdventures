@@ -18,81 +18,41 @@
     <script src="./main/theme.js" defer></script>
   </head>
   <body>
-    <button id="themeToggle" aria-label="schakel naar darkmodus">
-      <img id="themeIcon" src="symbols/moon_toggle.png" alt="" />
-    </button>
-
-    <header>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="https://github.com/account/repo">Learning Log</a></li>
-        </ul>
-      </nav>
-    </header>
-
     <main>
-      <form>
+      <button id="themeToggle" aria-label="schakel naar darkmodus">
+        <img id="themeIcon" src="symbols/moon_toggle.png" alt="" />
+      </button>
+
+      <h2 id="tekenen"><a href="./tekenen.html"> Volgende</a></h2>
+      <h2 id="gamen"><a href="./game.html"> Volgende </a></h2>
+
+      <!-- <header>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="https://github.com/account/repo">Learning Log</a></li>
+          </ul>
+        </nav> 
+       </header> -->
+
+      <!-- <form>
         <label><input type="radio" name="theme" value="light" />licht</label>
         <label><input type="radio" name="theme" value="dark" />donker</label>
-      </form>
-      <article id="tekenen">
-        <h1>Tekenen</h1>
-
-        <ul>
-          <li>
-            <a href="tekenen.html">
-              <!-- digital -->
-              <img
-                src="fotos/boze_princess_digital.png"
-                alt="boze princess"
-                width="32"
-                height="32"
-            /></a>
-          </li>
-          <li>
-            <!-- Animations -->
-            <img
-              src="fotos/boze_princess_digital.png"
-              alt="boze princess"
-              width="32"
-              height="32"
-            />
-          </li>
-          <li>
-            <!-- Traditional -->
-            <img
-              src="fotos/boze_princess_digital.png"
-              alt="boze princess"
-              width="32"
-              height="32"
-            />
-          </li>
-        </ul>
-      </article>
-      <article id="gamen">
-        <h1>Gamen</h1>
-        <p>Press Me</p>
-        <ul>
-          <li><a href="links.html">Links</a></li>
-          <li><a href="game.html">Game</a></li>
-          <li>Game play</li>
-        </ul>
-      </article>
+      </form> -->
     </main>
 
-    <footer>
-      <form action="https://api.web3forms.com/submit" method="POST">
-        <input
-          type="hidden"
-          name="access_key"
-          value="f74ce35f-e4ff-4bb1-b33f-d4af12bfb561"
-        />
-        <input type="text" name="name" required />
-        <input type="email" name="email" required />
-        <textarea name="message" required></textarea>
-        <button type="submit">Submit</button>
-      </form>
-    </footer>
+    <!-- <footer> -->
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input
+        type="hidden"
+        name="access_key"
+        value="f74ce35f-e4ff-4bb1-b33f-d4af12bfb561"
+      />
+      <input type="text" name="name" required />
+      <input type="email" name="email" required />
+      <textarea name="message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+    <!-- </footer> -->
   </body>
 </html>

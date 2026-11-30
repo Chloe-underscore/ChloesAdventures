@@ -1,7 +1,7 @@
 console.log("main.js geladen");
 const themeToggle = document.querySelector("#themeToggle");
 const themeIcon = document.querySelector("#themeIcon");
-const themeRadios = document.querySelectorAll('input[name="theme"]');
+// const themeRadios = document.querySelectorAll('input[name="theme"]');
 
 function setTheme(theme) {
   const mode = theme === "dark" ? "dark" : "light";
@@ -19,9 +19,9 @@ function setTheme(theme) {
     isDark ? "Schakel naar lichte modus" : "Schakel naar donkere modus",
   );
 
-  themeRadios.forEach((radio) => {
-    radio.checked = radio.value === mode;
-  });
+  // themeRadios.forEach((radio) => {
+  //   radio.checked = radio.value === mode;
+  // });
 }
 
 setTheme(localStorage.getItem("theme") === "dark" ? "dark" : "light");
@@ -35,8 +35,8 @@ themeToggle.addEventListener("click", () => {
   setTheme(currentTheme === "dark" ? "light" : "dark");
 });
 
-themeRadios.forEach((radio) => {
-  radio.addEventListener("change", () => {
-    setTheme(radio.value);
-  });
-});
+// themeRadios.forEach((radio) => {
+//   radio.addEventListener("change", () => {
+//     setTheme(radio.value);
+//   });
+// });

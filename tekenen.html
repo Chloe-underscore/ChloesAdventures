@@ -7,59 +7,79 @@
     <link rel="stylesheet" href="./css/normal.css" />
   </head>
 
-  <body>
-    <a href="index.html"> Home </a>
-    <!-- link naar reverence die ik heb gebruikt https://www.freecodecamp.org/news/how-to-create-an-image-gallery-with-css-grid-e0f0fd666a5c/ -->
-    <div id="container">
-      <div id="gallery">
-        <figure class="gallery__item gallery__item--1">
+  <body id="teken">
+    <main>
+      <header>
+        <article id="tekenen">
+          <h1>Welkom</h1>
+          <h2><a href="index.html"> Home </a></h2>
+        </article>
+      </header>
+
+      <section class="carousel">
+        <div class="img">
           <img
             src="digital_fotos/120 just chilling.png"
-            class="gallery__img"
-            alt="Image 1"
+            alt="meisje hurkt"
+            width="300px"
+            height="400px"
           />
-        </figure>
+        </div>
 
-        <figure class="gallery__item gallery__item--2">
+        <div class="img">
           <img
             src="digital_fotos/Diner_eatingTwoMen_Redraw_Digital_Do-30-07-2026_20Jr.png"
-            class="gallery__img"
-            alt="Image 2"
+            alt=" twee mannen in een diner"
+            width="300px"
+            height="400px"
           />
-        </figure>
+        </div>
 
-        <figure class="gallery__item gallery__item--3">
-          <img
-            src="digital_fotos/portret_schets_child_oefening_lineart.png"
-            class="gallery__img"
-            alt="Image 3"
-          />
-        </figure>
+        <div class="scroll-start">
+          <!-- Als de pagina laad begint het op deze foto-->
+          <div class="img">
+            <img
+              src="digital_fotos/portret_schets_child_oefening_lineart.png"
+              alt=" line art van een meisje"
+              width="700px"
+              height="400px"
+            />
+          </div>
+        </div>
 
-        <figure class="gallery__item gallery__item--4">
+        <div class="img">
           <img
             src="digital_fotos/Zonder titel136 (1).png"
-            class="gallery__img"
             alt="Amety, en Luz vecht dansen onder de maan"
+            width="300px"
+            height="400px"
           />
-        </figure>
+        </div>
 
-        <figure class="gallery__item gallery__item--5">
+        <div class="img">
           <img
             src="digital_fotos/tired witch.png"
-            class="gallery__img"
-            alt="Image 5"
+            alt="heks die koffie morst"
+            width="400px"
+            height="400px"
           />
-        </figure>
+        </div>
 
-        <figure class="gallery__item gallery__item--6">
+        <div class="img">
           <img
             src="digital_fotos/statue.png"
-            class="gallery__img"
-            alt="Image 6"
+            alt="zwart wit tekening van een nun"
+            width="300px"
+            height="400px"
           />
-        </figure>
+        </div>
+      </section>
+
+      <div class="recepten">
+        <h2>Recepten</h2>
+        <h3>Benodigdheden</h3>
+        <h3>Bereiding</h3>
       </div>
-    </div>
+    </main>
   </body>
 </html>
