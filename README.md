@@ -1,6 +1,40 @@
 # Learning log
 
-## do-26-11-2026'
+## Ma-30-11-2026
+
+### Wat zijn HTML landmark role elements?
+
+Het is een groot element van de structuur van je website.
+
+### Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+
+Je volgt een structuur vanaf h1, je kan geen h element skippen. Je kan dus niet een H6 element gebruiken zonder H5 element te hebben.
+
+### Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+
+Vaak geef ik geen toestemming, of ga ik naar een andere website. ik klik zelfs soms alles apart uit. Dit vragen ze soms meerdere keren. Ik heb wel met games dat ik toestemming geef, omdat ik anders de game niet kan spelen.
+
+Ik ben me na deze les nu wel meer bewust van de consequenties, en probeer zo goed mogelijk op te letten, en te kijken wat het inhoud.
+
+### Bi-weekly
+
+We hebben gekeken naar privacy, en toegankelijkheid. Dit waren de resultaten.
+Niet alle bedrijven laten weten wat ze met je data doen, en soms maken ze het lastig om te weigeren.
+
+![alt text](bi_weekly2.jpeg)
+
+## Vr-27-11-2026
+
+### Feedback
+
+Ik heb feedback gekregen op mijn website.
+Ik laat zien dat ik mijn eigen creativiteit in mijn website probeer terug te halen.
+Ik denk wel nog te groot, en moet dus op letten dat het niet te lastig wordt.
+Ik denk nu te groot, en moet proberen meer te focusen op interactie.
+Ik ga zelf nog opniew schetsen maken, en kijken hoe ik mijn website meer gebruikelijk kan maken, en interactief op een haalbare manier.
+![alt text](fotos/feedback_sprint1.png)
+
+## Do-26-11-2026'
 
 ### Tot nu toe
 
