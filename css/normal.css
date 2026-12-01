@@ -8,6 +8,20 @@
   font-weight: 400;
   font-style: normal;
 }
+@font-face {
+  font-family: atop;
+  src: url(../fonts/Atop-R99O3.ttf);
+  font-weight: 400;
+  font-style: normal;
+  font-display: fallback;
+}
+@font-face {
+  font-family: grityleBlack;
+  src: url(../fonts/GrityleBlack-vnlx9.ttf);
+  font-weight: 400;
+  font-style: normal;
+  font-display: fallback;
+}
 
 /**************************
 * MARK: Custom properties
@@ -23,6 +37,7 @@
 }
 
 html[data-theme="light"] {
+  font-family: "atop", sans-serif;
   box-sizing: border-box;
   color-scheme: light;
   --tekstkleur: yellow;
@@ -42,10 +57,12 @@ html[data-theme="dark"] {
 }
 html[data-theme="light"] #gamen {
   display: none;
+  font-family: "atop", sans-serif;
 }
 
 html[data-theme="dark"] #tekenen {
   display: none;
+  font-family: "grityleBlack", sans-serif;
 }
 
 #game {
@@ -164,7 +181,11 @@ main {
 /* End carousel */
 
 .recepten {
-  margin: 30em;
+  font-family: "atop", sans-serif;
+  font-size: x-large;
+  color: white;
+  text-shadow: 0.1em 0.1em 0.1em #1b1b1b;
+  margin: 20em;
   text-align: center;
 }
 h1 {
@@ -174,6 +195,7 @@ h1 {
 /* Begin volgende knoppen */
 
 h2#tekenen {
+  font-family: "atop", sans-serif;
   text-align: center;
   position: fixed;
   top: 30%;
@@ -183,6 +205,7 @@ h2#tekenen:hover {
   text-shadow: 0.1em 0 0.1em #1b1b1b;
 }
 h2#gamen {
+  font-family: "grityleBlack", sans-serif;
   text-align: center;
   position: fixed;
   top: 30%;
@@ -201,7 +224,7 @@ h2#gamen:hover {
 /* Gamen html pagina  */
 
 #effect {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "grityleBlack", sans-serif;
   font-size: 2rem;
   font-weight: 30;
   color: white;
@@ -213,6 +236,9 @@ h2#gamen:hover {
 }
 
 article#tekenen {
+  font-family: "atop", sans-serif;
+  color: white;
+  text-shadow: 0.1em 0.1em 0.1em #1b1b1b;
   text-align: center;
 }
 li {
