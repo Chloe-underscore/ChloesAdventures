@@ -253,5 +253,83 @@ a {
 }
 
 /**************************
+* formulier
+**************************/
+html {
+  --bg-invalid: lightpink;
+  --bg-valid: skyblue;
+  --highlight-valid: green;
+  --highlight-invalid: deeppink;
+}
+
+form {
+  max-width: 30em;
+  /* zo word het formulier niet te breed*/
+}
+form:valid {
+  background: var(--bg-valid);
+}
+label {
+  display: grid;
+  /* zo zit alles onder elkaar */
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+label:has(input[type="checkbox"]) {
+  display: flex;
+  /* zo zit de checkbow onder elkaar */
+}
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
+}
+input,
+textarea {
+  font: inherit;
+  border: 1px solid var (--highlight-invalid);
+}
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var (--highlight-invalid);
+  outline-offset: 0.2em;
+}
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+fieldset {
+  border: none;
+  padding: 1em;
+  background: var(--bg-invalid);
+  margin-blok-end: 1em;
+}
+fieldset:valid {
+  background: var(--bg-valid);
+}
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+button {
+  background: var(--highlight-invalid);
+  border: solid var(--highlight-invalid);
+  border-radius: 10px;
+}
+button:hover {
+  background: var(--bg-invalid);
+  border: solid var(--bg-invalid);
+}
+
+/**************************
 * MARK: Section teken pagina
 **************************/
