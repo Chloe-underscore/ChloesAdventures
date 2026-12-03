@@ -52,6 +52,7 @@ html {
   /************************
   * Light/Dark formulier
   ************************/
+
   --bg-invalid: light-dark (lightpink, white);
   --bg-valid: light-dark (skyblue, darkblue);
   --highlight-valid: light-dark(lightyellow, darkred);
@@ -63,8 +64,17 @@ html {
 **************************/
 
 html[data-theme="light"] {
-  /* font-family: "atop", sans-serif;
-  box-sizing: border-box; */
+  display: grid;
+  gap: 1em;
+  grid-template-rows: repeat(2, max-content);
+
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+
+  font-family: "atop", sans-serif;
+  box-sizing: border-box;
   color-scheme: light;
   color: var(--header);
   background-image: url(../fotos/zelfportret_25_11_2026_21jr.png);
@@ -72,8 +82,8 @@ html[data-theme="light"] {
   background-repeat: no-repeat;
 }
 html[data-theme="dark"] {
-  /* font-family: "GrityleBlack", sans-serif;
-  box-sizing: border-box; */
+  font-family: "GrityleBlack", sans-serif;
+  box-sizing: border-box;
   color-scheme: dark;
   color: var(--header);
   background-image: url(../fotos/Tanya_OC_BackPose_start_18-06-2026_End21-06-2026_20jr.png);
@@ -93,7 +103,8 @@ html[data-theme="dark"] #tekenen {
 }
 
 #themeToggle {
-  position: fixed;
+  grid-area: header;
+  position: relative;
   top: 10%;
   left: 48%;
   background: transparent;
@@ -103,10 +114,12 @@ html[data-theme="dark"] #tekenen {
   cursor: pointer;
 }
 #themeToggle:hover {
+  grid-area: header;
   opacity: 80%;
 }
 
 #themeToggle img {
+  grid-area: header;
   display: block;
   width: 20em;
   height: 20em;
@@ -149,11 +162,15 @@ h2#gamen:hover {
 #game {
   color-scheme: dark;
   background-image: var(--achtergrond);
+  display: grid;
+  grid-template-rows: 1fr 5fr 1fr;
 }
 
 #teken {
   color-scheme: light;
   background-image: var(--achtergrond);
+  /* display: grid; */
+  /* grid-template-rows: 1fr 3fr 1fr; */
 }
 
 /**************************
@@ -170,6 +187,7 @@ h2#gamen:hover {
 }
 
 body {
+  background-repeat: no-repeat;
 }
 
 /**************************
@@ -177,7 +195,6 @@ body {
 **************************/
 
 header {
-  margin: 2em;
 }
 
 /**************************
@@ -201,23 +218,22 @@ main {
 .carousel {
   display: grid;
   grid-template-columns: repeat(6, 3fr);
-  gap: 2em;
+  gap: 1em;
   --nav-btn-size: 40px;
   --nav-btn-bg: rgb(15, 23, 43);
   --nav-btn-txt: white;
-}
-
-.img {
-  /* grid-area: img; */
-  width: 100%;
-  aspect-ratio: 3/4;
-
-  & > img {
+  .img {
+    /* grid-area: img; */
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 10px;
-    box-shadow: 0 10px 20px rgba(0 0 0 / 0.25);
+    aspect-ratio: 3/4;
+
+    & > img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(0 0 0 / 0.25);
+    }
   }
 }
 
@@ -271,77 +287,152 @@ a {
 }
 
 /**************************
-* formulier
+* formulier light
 **************************/
 
 form {
+  color-scheme: light;
   max-width: 30em;
   /* zo word het formulier niet te breed*/
-}
-form:valid {
-  background: var(--bg-valid);
-}
-label {
-  display: grid;
-  /* zo zit alles onder elkaar */
-  gap: 0.25em;
-  margin-block-end: 1em;
-}
-label:has(input[type="checkbox"]) {
-  display: flex;
-  /* zo zit de checkbox onder elkaar */
-}
-textarea {
-  field-sizing: content;
-  min-height: 10lh;
-  padding: 1em;
-  caret-color: var(--highlight-invalid);
-}
-input,
-textarea {
-  font: inherit;
-  border: 1px solid var (--highlight-invalid);
-}
-input:focus,
-textarea:focus,
-button:focus {
-  outline: 0.2em solid var (--highlight-invalid);
-  outline-offset: 0.2em;
-}
-input:valid,
-textarea:valid {
-  border: 1px solid var(--highlight-valid);
-}
-input:valid:focus,
-textarea:valid:focus {
-  outline: 0.2em solid var(--highlight-valid);
-}
-fieldset {
-  border: none;
-  padding: 1em;
-  background: var(--bg-invalid);
-  margin-blok-end: 1em;
-}
-fieldset:valid {
-  background: var(--bg-valid);
-}
-legend {
-  background: inherit;
-  width: 100%;
-  margin: 0 -1em;
-  padding: 0.5em 1em 0;
-  font-weight: bold;
-}
-button {
-  background: var(--highlight-invalid);
-  border: solid var(--highlight-invalid);
-  border-radius: 10px;
-}
-button:hover {
-  background: var(--bg-invalid);
-  border: solid var(--bg-invalid);
+
+  form:valid {
+    background: var(--bg-valid);
+  }
+  label {
+    display: grid;
+    /* zo zit alles onder elkaar */
+    gap: 0.25em;
+    margin-block-end: 1em;
+  }
+  label:has(input[type="checkbox"]) {
+    display: flex;
+    /* zo zit de checkbox onder elkaar */
+  }
+  textarea {
+    field-sizing: content;
+    min-height: 10lh;
+    padding: 1em;
+    caret-color: var(--highlight-invalid);
+  }
+  input,
+  textarea {
+    font: inherit;
+    border: 1px solid var (--highlight-invalid);
+  }
+  input:focus,
+  textarea:focus,
+  button:focus {
+    outline: 0.2em solid var (--highlight-invalid);
+    outline-offset: 0.2em;
+  }
+  input:valid,
+  textarea:valid {
+    border: 1px solid var(--highlight-valid);
+  }
+  input:valid:focus,
+  textarea:valid:focus {
+    outline: 0.2em solid var(--highlight-valid);
+  }
+  fieldset {
+    border: none;
+    padding: 1em;
+    background: var(--bg-invalid);
+    margin-blok-end: 1em;
+  }
+  fieldset:valid {
+    background: var(--bg-valid);
+  }
+  legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: 0.5em 1em 0;
+    font-weight: bold;
+  }
+  button {
+    background: var(--highlight-invalid);
+    border: solid var(--highlight-invalid);
+    border-radius: 10px;
+  }
+  button:hover {
+    background: var(--bg-invalid);
+    border: solid var(--bg-invalid);
+  }
 }
 
+/**************************
+* formulier Dark
+**************************/
+form {
+  color-scheme: dark;
+  max-width: 30em;
+  margin-top: 10em;
+  /* zo word het formulier niet te breed*/
+
+  form:valid {
+    background: var(--bg-valid);
+  }
+  label {
+    display: grid;
+    /* zo zit alles onder elkaar */
+    gap: 0.25em;
+    margin-block-end: 1em;
+  }
+  label:has(input[type="checkbox"]) {
+    display: flex;
+    /* zo zit de checkbox onder elkaar */
+  }
+  textarea {
+    field-sizing: content;
+    min-height: 10lh;
+    padding: 1em;
+    caret-color: var(--highlight-invalid);
+  }
+  input,
+  textarea {
+    font: inherit;
+    border: 1px solid var (--highlight-invalid);
+  }
+  input:focus,
+  textarea:focus,
+  button:focus {
+    outline: 0.2em solid var (--highlight-invalid);
+    outline-offset: 0.2em;
+  }
+  input:valid,
+  textarea:valid {
+    border: 1px solid var(--highlight-valid);
+  }
+  input:valid:focus,
+  textarea:valid:focus {
+    outline: 0.2em solid var(--highlight-valid);
+  }
+  fieldset {
+    border: none;
+    padding: 1em;
+    background: var(--bg-invalid);
+    margin-blok-end: 1em;
+  }
+  fieldset:valid {
+    background: var(--bg-valid);
+  }
+  legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: 0.5em 1em 0;
+    font-weight: bold;
+  }
+  button {
+    background: var(--highlight-invalid);
+    border: solid var(--highlight-invalid);
+    border-radius: 10px;
+  }
+  button:hover {
+    background: var(--bg-invalid);
+    border: solid var(--bg-invalid);
+  }
+}
 /**************************
 * MARK: Section teken pagina
 **************************/
