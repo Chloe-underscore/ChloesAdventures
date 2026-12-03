@@ -48,21 +48,15 @@ html {
     linear-gradient(pink, skyblue),
     linear-gradient(black, red)
   );
-
-  /************************
-  * Light/Dark formulier
-  ************************/
-
   --bg-invalid: light-dark (lightpink, white);
   --bg-valid: light-dark (skyblue, darkblue);
   --highlight-valid: light-dark(lightyellow, darkred);
   --highlight-invalid: light-dark (deeppink, slateblue);
 }
 
-/**************************
-* Dark/Light mode switch 
-**************************/
-
+/**************************************
+* Dark/Light mode switch Javascript
+**************************************/
 html[data-theme="light"] {
   display: grid;
   gap: 1em;
@@ -82,6 +76,15 @@ html[data-theme="light"] {
   background-repeat: no-repeat;
 }
 html[data-theme="dark"] {
+  display: grid;
+  gap: 1em;
+  grid-template-rows: repeat(2, max-content);
+
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+
   font-family: "GrityleBlack", sans-serif;
   box-sizing: border-box;
   color-scheme: dark;
@@ -90,6 +93,10 @@ html[data-theme="dark"] {
   background-size: cover;
   background-repeat: no-repeat;
 }
+
+/**************************************
+* Dark/Light mode andere pagina's
+**************************************/
 html[data-theme="light"] #gamen {
   color-scheme: light;
   display: none;
@@ -102,6 +109,9 @@ html[data-theme="dark"] #tekenen {
   font-family: "grityleBlack", sans-serif;
 }
 
+/**************************************
+* Dark/Light mode toggle plaatjes
+**************************************/
 #themeToggle {
   grid-area: header;
   position: relative;
@@ -138,7 +148,7 @@ h2#tekenen {
   left: 49%;
 }
 h2#tekenen:hover {
-  text-shadow: 0.1em 0 0.1em #1b1b1b;
+  text-shadow: 0.1em 0 0.1em white;
 }
 h2#gamen {
   font-family: "grityleBlack", sans-serif;
@@ -157,20 +167,240 @@ h2#gamen:hover {
 }
 
 /************************************
-* achtergrond 2 pagina's (body)
+* MARK: Body Teken
 ************************************/
-#game {
-  color-scheme: dark;
-  background-image: var(--achtergrond);
-  display: grid;
-  grid-template-rows: 1fr 5fr 1fr;
-}
 
 #teken {
   color-scheme: light;
   background-image: var(--achtergrond);
-  /* display: grid; */
-  /* grid-template-rows: 1fr 3fr 1fr; */
+
+  article#tekenen {
+    font-family: "atop", sans-serif;
+    color: white;
+    text-shadow: 0.1em 0.1em 0.1em #1b1b1b;
+    text-align: center;
+  }
+
+  /*
+* Carousel  link naar carosel voorbeeld: https://freefrontend.com/css-carousels/ 
+*/
+
+  .carousel {
+    display: grid;
+    grid-template-columns: repeat(6, 3fr);
+    gap: 1em;
+    --nav-btn-size: 40px;
+    --nav-btn-bg: rgb(15, 23, 43);
+    --nav-btn-txt: white;
+
+    .img {
+      /* grid-area: img; */
+      width: 100%;
+      aspect-ratio: 3/4;
+
+      & > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+        box-shadow: 0 10px 20px rgba(0 0 0 / 0.25);
+      }
+    }
+  }
+
+  /*
+* Recepten boek
+ */
+
+  .recepten {
+    font-family: "atop", sans-serif;
+    font-size: x-large;
+    color: white;
+    text-shadow: 0.1em 0.1em 0.1em #1b1b1b;
+    margin: 20em;
+    text-align: center;
+  }
+  /* h1 {
+    color: var(--kopkleur);
+  } */
+
+  /* a {
+    color: var(--links);
+    text-decoration: none;
+  }
+
+  li {
+    margin: 2em;
+    text-decoration: dashed;
+  } */
+  /*
+* formulier light
+*/
+
+  form {
+    color-scheme: light;
+    max-width: 30em;
+    /* zo word het formulier niet te breed*/
+  }
+  form:valid {
+    background: var(--bg-valid);
+  }
+  label {
+    display: grid;
+    /* zo zit alles onder elkaar */
+    gap: 0.25em;
+    margin-block-end: 1em;
+  }
+  label:has(input[type="checkbox"]) {
+    display: flex;
+    /* zo zit de checkbox onder elkaar */
+  }
+  textarea {
+    field-sizing: content;
+    color: var(--text);
+    min-height: 10lh;
+    padding: 1em;
+    caret-color: var(--highlight-invalid);
+  }
+  input,
+  textarea {
+    font: inherit;
+    border: 1px solid var (--highlight-invalid);
+  }
+  input:focus,
+  textarea:focus,
+  button:focus {
+    outline: 0.2em solid var (--highlight-invalid);
+    outline-offset: 0.2em;
+  }
+  input:valid,
+  textarea:valid {
+    border: 1px solid var(--highlight-valid);
+  }
+  input:valid:focus,
+  textarea:valid:focus {
+    outline: 0.2em solid var(--highlight-valid);
+  }
+  fieldset {
+    border: none;
+    padding: 1em;
+    background: var(--bg-invalid);
+    /* margin-blok-end: 1em; */
+  }
+  fieldset:valid {
+    background: var(--bg-valid);
+  }
+  legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: 0.5em 1em 0;
+    font-weight: bold;
+  }
+  button {
+    background: var(--highlight-invalid);
+    border: solid var(--highlight-invalid);
+    border-radius: 10px;
+  }
+  button:hover {
+    background: var(--bg-invalid);
+    border: solid var(--bg-invalid);
+  }
+}
+
+/*
+* MARK: Body Game
+*/
+#game {
+  color-scheme: dark;
+  background-image: var(--achtergrond);
+  text-align: center;
+
+  #effect {
+    font-family: "grityleBlack", sans-serif;
+    font-size: 2rem;
+    font-weight: 30;
+    color: white;
+    text-transform: uppercase;
+    text-shadow:
+      -0.09em 0 0.01em cyan,
+      0.09em 0 0.01em red;
+  }
+
+  /*
+* formulier Dark
+*/
+  form {
+    color-scheme: dark;
+    max-width: 30em;
+    margin-top: 10em;
+
+    /* zo word het formulier niet te breed*/
+
+    form:valid {
+      background: var(--bg-valid);
+    }
+    label {
+      display: grid;
+      /* zo zit alles onder elkaar */
+      gap: 0.25em;
+      margin-block-end: 1em;
+    }
+    label:has(input[type="checkbox"]) {
+      display: flex;
+      /* zo zit de checkbox onder elkaar */
+    }
+    textarea {
+      field-sizing: content;
+      min-height: 10lh;
+      padding: 1em;
+      caret-color: var(--highlight-invalid);
+    }
+    input,
+    textarea {
+      font: inherit;
+      border: 1px solid var (--highlight-invalid);
+    }
+    input:focus,
+    textarea:focus,
+    button:focus {
+      outline: 0.2em solid var (--highlight-invalid);
+      outline-offset: 0.2em;
+    }
+    input:valid,
+    textarea:valid {
+      border: 1px solid var(--highlight-valid);
+    }
+    input:valid:focus,
+    textarea:valid:focus {
+      outline: 0.2em solid var(--highlight-valid);
+    }
+    fieldset {
+      border: none;
+      padding: 1em;
+      background: var(--bg-invalid);
+      /* margin-blok-end: 1em; */
+    }
+    fieldset:valid {
+      background: var(--bg-valid);
+    }
+    legend {
+      background: inherit;
+      width: 100%;
+      margin: 0 -1em;
+      padding: 0.5em 1em 0;
+      font-weight: bold;
+    }
+    button {
+      background: var(--highlight-invalid);
+      border: solid var(--highlight-invalid);
+      border-radius: 10px;
+    }
+    button:hover {
+      background: var(--bg-invalid);
+      border: solid var(--bg-invalid);
+    }
+  }
 }
 
 /**************************
@@ -188,6 +418,22 @@ h2#gamen:hover {
 
 body {
   background-repeat: no-repeat;
+
+  /* text-align: center; */
+
+  li {
+    margin: 2em;
+    text-decoration: dashed;
+  }
+
+  a {
+    color: var(--links);
+    text-decoration: none;
+  }
+
+  h1 {
+    color: var(--kopkleur);
+  }
 }
 
 /**************************
@@ -209,230 +455,9 @@ footer {
 **************************/
 
 main {
+  /* text-align: center; */
 }
 
-/**************************
-* Carousel  link naar carosel voorbeeld: https://freefrontend.com/css-carousels/ 
-**************************/
-
-.carousel {
-  display: grid;
-  grid-template-columns: repeat(6, 3fr);
-  gap: 1em;
-  --nav-btn-size: 40px;
-  --nav-btn-bg: rgb(15, 23, 43);
-  --nav-btn-txt: white;
-  .img {
-    /* grid-area: img; */
-    width: 100%;
-    aspect-ratio: 3/4;
-
-    & > img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      border-radius: 10px;
-      box-shadow: 0 10px 20px rgba(0 0 0 / 0.25);
-    }
-  }
-}
-
-/*************************
-* Recepten boek
- ************************/
-
-.recepten {
-  font-family: "atop", sans-serif;
-  font-size: x-large;
-  color: white;
-  text-shadow: 0.1em 0.1em 0.1em #1b1b1b;
-  margin: 20em;
-  text-align: center;
-}
-h1 {
-  color: var(--kopkleur);
-}
-
-article#tekenen {
-  font-family: "atop", sans-serif;
-  color: white;
-  text-shadow: 0.1em 0.1em 0.1em #1b1b1b;
-  text-align: center;
-}
-
-/****************************
-* Gamen html pagina  
-****************************/
-
-#effect {
-  font-family: "grityleBlack", sans-serif;
-  font-size: 2rem;
-  font-weight: 30;
-  color: white;
-  text-align: center;
-  text-transform: uppercase;
-  text-shadow:
-    -0.09em 0 0.01em cyan,
-    0.09em 0 0.01em red;
-}
-
-li {
-  margin: 2em;
-  text-decoration: dashed;
-}
-
-a {
-  color: var(--links);
-  text-decoration: none;
-}
-
-/**************************
-* formulier light
-**************************/
-
-form {
-  color-scheme: light;
-  max-width: 30em;
-  /* zo word het formulier niet te breed*/
-
-  form:valid {
-    background: var(--bg-valid);
-  }
-  label {
-    display: grid;
-    /* zo zit alles onder elkaar */
-    gap: 0.25em;
-    margin-block-end: 1em;
-  }
-  label:has(input[type="checkbox"]) {
-    display: flex;
-    /* zo zit de checkbox onder elkaar */
-  }
-  textarea {
-    field-sizing: content;
-    min-height: 10lh;
-    padding: 1em;
-    caret-color: var(--highlight-invalid);
-  }
-  input,
-  textarea {
-    font: inherit;
-    border: 1px solid var (--highlight-invalid);
-  }
-  input:focus,
-  textarea:focus,
-  button:focus {
-    outline: 0.2em solid var (--highlight-invalid);
-    outline-offset: 0.2em;
-  }
-  input:valid,
-  textarea:valid {
-    border: 1px solid var(--highlight-valid);
-  }
-  input:valid:focus,
-  textarea:valid:focus {
-    outline: 0.2em solid var(--highlight-valid);
-  }
-  fieldset {
-    border: none;
-    padding: 1em;
-    background: var(--bg-invalid);
-    margin-blok-end: 1em;
-  }
-  fieldset:valid {
-    background: var(--bg-valid);
-  }
-  legend {
-    background: inherit;
-    width: 100%;
-    margin: 0 -1em;
-    padding: 0.5em 1em 0;
-    font-weight: bold;
-  }
-  button {
-    background: var(--highlight-invalid);
-    border: solid var(--highlight-invalid);
-    border-radius: 10px;
-  }
-  button:hover {
-    background: var(--bg-invalid);
-    border: solid var(--bg-invalid);
-  }
-}
-
-/**************************
-* formulier Dark
-**************************/
-form {
-  color-scheme: dark;
-  max-width: 30em;
-  margin-top: 10em;
-  /* zo word het formulier niet te breed*/
-
-  form:valid {
-    background: var(--bg-valid);
-  }
-  label {
-    display: grid;
-    /* zo zit alles onder elkaar */
-    gap: 0.25em;
-    margin-block-end: 1em;
-  }
-  label:has(input[type="checkbox"]) {
-    display: flex;
-    /* zo zit de checkbox onder elkaar */
-  }
-  textarea {
-    field-sizing: content;
-    min-height: 10lh;
-    padding: 1em;
-    caret-color: var(--highlight-invalid);
-  }
-  input,
-  textarea {
-    font: inherit;
-    border: 1px solid var (--highlight-invalid);
-  }
-  input:focus,
-  textarea:focus,
-  button:focus {
-    outline: 0.2em solid var (--highlight-invalid);
-    outline-offset: 0.2em;
-  }
-  input:valid,
-  textarea:valid {
-    border: 1px solid var(--highlight-valid);
-  }
-  input:valid:focus,
-  textarea:valid:focus {
-    outline: 0.2em solid var(--highlight-valid);
-  }
-  fieldset {
-    border: none;
-    padding: 1em;
-    background: var(--bg-invalid);
-    margin-blok-end: 1em;
-  }
-  fieldset:valid {
-    background: var(--bg-valid);
-  }
-  legend {
-    background: inherit;
-    width: 100%;
-    margin: 0 -1em;
-    padding: 0.5em 1em 0;
-    font-weight: bold;
-  }
-  button {
-    background: var(--highlight-invalid);
-    border: solid var(--highlight-invalid);
-    border-radius: 10px;
-  }
-  button:hover {
-    background: var(--bg-invalid);
-    border: solid var(--bg-invalid);
-  }
-}
 /**************************
 * MARK: Section teken pagina
 **************************/
