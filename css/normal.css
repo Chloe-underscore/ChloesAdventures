@@ -145,7 +145,7 @@ h2#tekenen {
   text-align: center;
   position: fixed;
   top: 50%;
-  left: 49%;
+  left: 50%;
 }
 h2#tekenen:hover {
   text-shadow: 0.1em 0 0.1em white;
@@ -156,7 +156,7 @@ h2#gamen {
   text-align: center;
   position: fixed;
   top: 50%;
-  left: 49%;
+  left: 50%;
 }
 h2#gamen:hover {
   color: white;
@@ -233,6 +233,7 @@ h2#gamen:hover {
     margin: 2em;
     text-decoration: dashed;
   } */
+
   /*
 * formulier light
 */
@@ -315,6 +316,8 @@ h2#gamen:hover {
   color-scheme: dark;
   background-image: var(--achtergrond);
   text-align: center;
+  display: grid;
+  grid-template-areas: repeat(3, 1fr);
 
   #effect {
     font-family: "grityleBlack", sans-serif;
