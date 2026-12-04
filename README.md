@@ -1,5 +1,19 @@
 # Learning log
 
+## Vr-4-12-2026
+
+## Do-3-12-2026
+
+Huiswerk gedaan.
+
+## Wo-2-12-2026
+
+Grid geleerd in practicum
+
+## Di-1-12-2026
+
+Practicum gevolgt over formulieren
+
 ## Ma-30-11-2026
 
 ### Wat zijn HTML landmark role elements?

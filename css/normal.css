@@ -139,7 +139,7 @@ html[data-theme="dark"] #tekenen {
 * Begin volgende knop
 ****************************/
 
-h2#tekenen {
+h1#tekenen {
   font-family: "atop", sans-serif;
   font-size: 3em;
   text-align: center;
@@ -147,10 +147,10 @@ h2#tekenen {
   top: 50%;
   left: 50%;
 }
-h2#tekenen:hover {
+h1#tekenen:hover {
   text-shadow: 0.1em 0 0.1em white;
 }
-h2#gamen {
+h1#gamen {
   font-family: "grityleBlack", sans-serif;
   font-size: 3em;
   text-align: center;
@@ -158,7 +158,7 @@ h2#gamen {
   top: 50%;
   left: 50%;
 }
-h2#gamen:hover {
+h1#gamen:hover {
   color: white;
   text-align: center;
   text-shadow:
