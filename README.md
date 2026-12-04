@@ -2,17 +2,22 @@
 
 ## Vr-4-12-2026
 
+Ik heb feedback gekregen over mijn website, en ik ga wat veranderingen maken.
+(voeg fotos toe van tot nu)
+
 ## Do-3-12-2026
 
-Huiswerk gedaan.
+Huiswerk gedaan. (voeg resultaten toe desnoods van feedback hier boven)
 
 ## Wo-2-12-2026
 
 Grid geleerd in practicum
+(voeg resultaten toe)
 
 ## Di-1-12-2026
 
 Practicum gevolgt over formulieren
+(voeg resultaten toe)
 
 ## Ma-30-11-2026
 
