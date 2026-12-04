@@ -166,6 +166,15 @@ h1#gamen:hover {
     0.09em 0 0.01em red;
 }
 
+ul#tekenen {
+  font-family: "atop", sans-serif;
+  font-size: 1em;
+  text-align: center;
+  position: fixed;
+  top: 60%;
+  left: 50%;
+}
+
 /************************************
 * MARK: Body Teken
 ************************************/
