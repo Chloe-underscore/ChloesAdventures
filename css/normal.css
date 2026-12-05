@@ -32,14 +32,15 @@ html {
   color-scheme: light dark;
   --header: light-dark(hotpink, yellow);
   --text: light-dark(#181818, white);
+  --link: light-dark(purple, aqua);
   --achtergrond: light-dark(
     linear-gradient(indigo, skyblue),
-    linear-gradient(black, blue)
+    linear-gradient(indigo, pink)
   );
-  --bg-invalid: light-dark (lightpink, white);
-  --bg-valid: light-dark (skyblue, darkblue);
+  --bg-invalid: light-dark(lightpink, skyblue);
+  --bg-valid: light-dark(skyblue, darkblue);
   --highlight-valid: light-dark(lightyellow, darkred);
-  --highlight-invalid: light-dark (deeppink, slateblue);
+  --highlight-invalid: light-dark(deeppink, slateblue);
 }
 
 html:has([value="light"]:checked) {
@@ -141,7 +142,7 @@ main {
       translate: 10vw;
       width: 80vw;
       height: 80vw;
-      margin-right: 50em;
+      margin-right: 10em;
       object-fit: contain;
     }
   }
@@ -153,12 +154,18 @@ main {
 
 footer {
   grid-area: footer;
-  html {
-    --bg-invalid: lightpink;
-    --bg-valid: skyblue;
-    --highlight-valid: green;
-    --highlight-invalid: deeppink;
+  justify-self: center;
+
+  li > a {
+    font-family: "grityblack";
+    font-weight: 900;
+    color: var(--link);
+    text-decoration: none;
   }
+  li {
+    list-style-type: none;
+  }
+
   form {
     max-width: 30em;
     /* zo word het formulier niet te breed*/
@@ -186,12 +193,12 @@ footer {
   input,
   textarea {
     font: inherit;
-    border: 1px solid var (--highlight-invalid);
+    border: 1px solid var(--highlight-invalid);
   }
   input:focus,
   textarea:focus,
   button:focus {
-    outline: 0.2em solid var (--highlight-invalid);
+    outline: 0.2em solid var(--highlight-invalid);
     outline-offset: 0.2em;
   }
   input:valid,
