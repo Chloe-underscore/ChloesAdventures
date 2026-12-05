@@ -10,14 +10,14 @@
 }
 
 @font-face {
-  font-family: atop;
+  font-family: "atop";
   src: url(../fonts/Atop-R99O3.ttf);
   font-weight: 400;
   font-style: normal;
   font-display: fallback;
 }
 @font-face {
-  font-family: grityleBlack;
+  font-family: "grityleBlack";
   src: url(../fonts/GrityleBlack-vnlx9.ttf);
   font-weight: 400;
   font-style: normal;
@@ -27,19 +27,26 @@
 /**************************
 * MARK: Custom properties
 **************************/
+
 html {
   color-scheme: light dark;
-  --header: light-dark(skyblue, white);
-  --links: light-dark(deepskyblue, white);
-  --text: light-dark(black, white);
+  --header: light-dark(hotpink, yellow);
+  --text: light-dark(#181818, white);
   --achtergrond: light-dark(
-    linear-gradient(pink, skyblue),
-    linear-gradient(black, red)
+    linear-gradient(indigo, skyblue),
+    linear-gradient(black, blue)
   );
   --bg-invalid: light-dark (lightpink, white);
   --bg-valid: light-dark (skyblue, darkblue);
   --highlight-valid: light-dark(lightyellow, darkred);
   --highlight-invalid: light-dark (deeppink, slateblue);
+}
+
+html:has([value="light"]:checked) {
+  color-scheme: light;
+}
+html:has([value="dark"]:checked) {
+  color-scheme: dark;
 }
 
 /**************************
@@ -59,8 +66,35 @@ body {
   display: grid;
   gap: 1em;
   grid-template-columns: repeat(1, 1fr);
-  grid-template-rows: repeat(4, 1fr);
+  grid-template-rows: repeat(4, max-content);
   grid-template-areas: "header" "main" "footer";
+  background-image: var(--achtergrond);
+
+  h1 {
+    font-family: "atop", sans-serif;
+    font-weight: 400;
+    color: var(--header);
+    text-shadow: 0.1em 0.1em 0.1em blue;
+    text-align: center;
+    margin: 1em;
+  }
+  h2 {
+    font-family: "atop", sans-serif;
+    font-weight: 400;
+    color: var(--header);
+    text-shadow: 0.1em 0.1em 0.1em blue;
+    text-align: center;
+    margin: 1em;
+  }
+  p {
+    font-family: "grityleBlack", sans-serif;
+    max-width: 50em;
+    text-align: left;
+    justify-self: center;
+    margin: 1em;
+    margin-bottom: 3em;
+    color: var(--text);
+  }
 }
 
 /**************************
@@ -74,14 +108,9 @@ header {
     height: 100%;
     object-fit: contain;
   }
-}
-
-/**************************
-* MARK: Footer
-**************************/
-
-footer {
-  grid-area: footer;
+  form {
+    justify-self: center;
+  }
 }
 
 /**************************
@@ -98,6 +127,7 @@ main {
     left: 5em;
     overflow: auto;
     scroll-snap-type: mandatory;
+    scroll-behavior: inherit;
     li {
       list-style-type: none;
     }
@@ -108,13 +138,93 @@ main {
       border-radius: 10px;
     }
     video {
+      translate: 10vw;
       width: 80vw;
       height: 80vw;
-      margin-right: 10em;
-      justify-content: center;
-      align-items: center;
-      align-content: center;
+      margin-right: 50em;
       object-fit: contain;
     }
+  }
+}
+
+/**************************
+* MARK: Footer
+**************************/
+
+footer {
+  grid-area: footer;
+  html {
+    --bg-invalid: lightpink;
+    --bg-valid: skyblue;
+    --highlight-valid: green;
+    --highlight-invalid: deeppink;
+  }
+  form {
+    max-width: 30em;
+    /* zo word het formulier niet te breed*/
+  }
+  form:valid {
+    background: var(--bg-valid);
+  }
+  label {
+    display: grid;
+    /* zo zit alles onder elkaar */
+    gap: 0.25em;
+    margin-block-end: 1em;
+  }
+  label:has(input[type="checkbox"]) {
+    display: flex;
+    /* zo zit de checkbow onder elkaar */
+  }
+  textarea {
+    field-sizing: content;
+    min-height: 10lh;
+    padding: 1em;
+    caret-color: var(--highlight-invalid);
+    /* geeft andere kleur aan cursor (wanneer je typt)  */
+  }
+  input,
+  textarea {
+    font: inherit;
+    border: 1px solid var (--highlight-invalid);
+  }
+  input:focus,
+  textarea:focus,
+  button:focus {
+    outline: 0.2em solid var (--highlight-invalid);
+    outline-offset: 0.2em;
+  }
+  input:valid,
+  textarea:valid {
+    border: 1px solid var(--highlight-valid);
+  }
+  input:valid:focus,
+  textarea:valid:focus {
+    outline: 0.2em solid var(--highlight-valid);
+  }
+  fieldset {
+    border: none;
+    padding: 1em;
+    background: var(--bg-invalid);
+    margin-blok-end: 1em;
+  }
+  fieldset:valid {
+    background: var(--bg-valid);
+  }
+  legend {
+    background: inherit;
+    width: 100%;
+    margin: 0 -1em;
+    padding: 0.5em 1em 0;
+    font-weight: bold;
+  }
+  button {
+    background: var(--highlight-invalid);
+    border: solid var(--highlight-invalid);
+    border-radius: 10px;
+  }
+  button:hover {
+    background: var(--bg-invalid);
+    border: solid var(--bg-invalid);
   }
 }
