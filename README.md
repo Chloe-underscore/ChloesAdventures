@@ -2,11 +2,18 @@
 
 ## Vr-4-12-2026
 
-Ik heb feedback gekregen over mijn website, en ik ga wat veranderingen maken.
+Ik heb feedback gekregen over mijn website van Barbara, en ik ga wat veranderingen maken.
+Ik moest ook nog aan Vasilis vragen of mijn navigatie tussen light en dark mode wel mag of niet.
 (voeg fotos toe van tot nu)
+(voeg fotos van schets voorbeelden toe)
+
+Ik heb ook nog feedback gekregen van Vasilis
+Het werd me toch aangeraden om het op 1 pagina te houden, zodat de structuur goed zit, aangezien alles nu een beetje kapot is.
+Ik moet het op 1 pagina houden, en de dark en light mode gebruiken van css en niet van javascript.
 
 ## Do-3-12-2026
 
+Ik heb geprobeerd een grid toe te voegen, en @media te gebruiken, maar er lijkt toch iets mis te gaan. Ik heb wel al mijn Css opgeschoond.
 Huiswerk gedaan. (voeg resultaten toe desnoods van feedback hier boven)
 
 ## Wo-2-12-2026
