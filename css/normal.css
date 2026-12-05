@@ -32,12 +32,12 @@ html {
   color-scheme: light dark;
   --header: light-dark(hotpink, yellow);
   --text: light-dark(white, white);
-  --link: light-dark(white, cornflowerblue);
+  --link: light-dark(white, yellow);
   --achtergrond: light-dark(
     linear-gradient(darkred, indigo),
     linear-gradient(indigo, pink)
   );
-  --bg-invalid: light-dark(lightpink, skyblue);
+  --bg-invalid: light-dark(lightpink, royalblue);
   --bg-valid: light-dark(skyblue, darkblue);
   --highlight-valid: light-dark(lightyellow, darkred);
   --highlight-invalid: light-dark(deeppink, slateblue);
@@ -232,7 +232,7 @@ footer {
     font-weight: 100;
     scale: 3/2 2s;
     color: var(--link);
-    text-decoration: none;
+    text-decoration: underline overline;
   }
   li {
     list-style-type: none;
