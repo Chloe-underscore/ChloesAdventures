@@ -149,6 +149,74 @@ main {
       margin-left: 5em;
     }
   }
+  @media (width < 110em) {
+    img {
+      max-width: 50vw;
+      max-height: 50vw;
+    }
+    video {
+      max-width: 50vw;
+      max-height: 50vw;
+    }
+    h1,
+    h2,
+    .nav,
+    p {
+      font-size: 2em;
+    }
+  }
+  @media (width < 50em) {
+    img {
+      max-width: 50vw;
+      max-height: 50vw;
+    }
+    video {
+      max-width: 50vw;
+      max-height: 50vw;
+    }
+    h1,
+    h2,
+    .nav,
+    p {
+      font-size: 2em;
+    }
+  }
+  @media (width < 40em) {
+    img {
+      max-width: 100vw;
+      max-height: 100vw;
+    }
+    video {
+      max-width: 100vw;
+      max-height: 100vw;
+    }
+    h2 {
+      font-size: 2em;
+    }
+    h1,
+    .nav,
+    p {
+      font-size: 1em;
+    }
+  }
+  @media (width < 10em) {
+    img {
+      max-width: 80vw;
+      max-height: 80vw;
+    }
+    video {
+      max-width: 80vw;
+      max-height: 80vw;
+    }
+    h2 {
+      font-size: 2em;
+    }
+    h1,
+    .nav,
+    p {
+      font-size: 1em;
+    }
+  }
 }
 
 /**************************
