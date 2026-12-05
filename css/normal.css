@@ -31,10 +31,10 @@
 html {
   color-scheme: light dark;
   --header: light-dark(hotpink, yellow);
-  --text: light-dark(#181818, white);
-  --link: light-dark(purple, aqua);
+  --text: light-dark(white, white);
+  --link: light-dark(white, cornflowerblue);
   --achtergrond: light-dark(
-    linear-gradient(indigo, skyblue),
+    linear-gradient(darkred, indigo),
     linear-gradient(indigo, pink)
   );
   --bg-invalid: light-dark(lightpink, skyblue);
@@ -135,15 +135,18 @@ main {
     img {
       width: 50vw;
       height: 50vw;
-      object-fit: contain;
+      object-fit: cover;
+      margin: 1em;
       border-radius: 10px;
     }
     video {
-      translate: 10vw;
-      width: 80vw;
-      height: 80vw;
+      width: 50vw;
+      height: 50vw;
       margin-right: 10em;
       object-fit: contain;
+    }
+    video:nth-of-type(1) {
+      margin-left: 5em;
     }
   }
 }
@@ -157,13 +160,15 @@ footer {
   justify-self: center;
 
   li > a {
-    font-family: "grityblack";
-    font-weight: 900;
+    font-family: "atop";
+    font-weight: 100;
+    scale: 3/2 2s;
     color: var(--link);
     text-decoration: none;
   }
   li {
     list-style-type: none;
+    margin: 1em;
   }
 
   form {
@@ -194,6 +199,7 @@ footer {
   textarea {
     font: inherit;
     border: 1px solid var(--highlight-invalid);
+    border-radius: 10px;
   }
   input:focus,
   textarea:focus,
@@ -213,7 +219,8 @@ footer {
     border: none;
     padding: 1em;
     background: var(--bg-invalid);
-    margin-blok-end: 1em;
+    margin-block-end: 1em;
+    border-radius: 5px;
   }
   fieldset:valid {
     background: var(--bg-valid);
@@ -224,6 +231,7 @@ footer {
     margin: 0 -1em;
     padding: 0.5em 1em 0;
     font-weight: bold;
+    border-radius: 5px;
   }
   button {
     background: var(--highlight-invalid);
