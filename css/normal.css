@@ -96,6 +96,15 @@ body {
     margin-bottom: 3em;
     color: var(--text);
   }
+
+  h1,
+  h2,
+  img,
+  p:focus-visible {
+    /* outline: 3px solid var(--highlight-valid); */
+    outline: hidden;
+    /* outline-offset: 4px; */
+  }
 }
 
 /**************************
