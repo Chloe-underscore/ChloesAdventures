@@ -1,5 +1,24 @@
 # Learning log
 
+## Zo-6-12-2026
+
+Ik ben vooral puntjes op de I gaan zetten.
+Ik heb een focus state toegevoegd, zodat mensen de tekst kunnen lezen, en ik heb @media toegevoegd om het responsive te maken (dit is nog een work in progress).
+Ik ben ook alvast gaan kijken naar HTML checker.
+Ik heb daarin ook al mijn fouten gefixed.
+
+1. img was dicht (/img)
+2. spaties in mijn afbeelding namen weggehaald
+3. formulier heb ik dicht gemaakt (/form)
+
+## Za-5-12-2026
+
+Ik ben opnieuw gaan beginnen met mijn pagina. Ik heb ervoor gekozen om het op 1 pagina te houden, en geen content te verstoppen.
+
+Ik ben eerst mijn foto's en animaties gaan toevoegen in mijn html. Ik ben daarna pas in mijn css gaan werken, en heb alles verdeeld in grid-areas, zodat het netjes komt te staan.
+
+Ik probeer het voornamelijk simpel te houden, zodat ik gewoon een goede basis heb waarin ik kan verder werken.
+
 ## Vr-4-12-2026
 
 Ik heb feedback gekregen over mijn website van Barbara, en ik ga wat veranderingen maken.
