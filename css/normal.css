@@ -142,8 +142,8 @@ main {
       list-style-type: none;
     }
     img {
-      width: 50vw;
-      height: 50vw;
+      width: 40vw;
+      height: 40vw;
       object-fit: cover;
       margin: 1em;
       border-radius: 10px;
