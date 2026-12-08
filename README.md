@@ -1,5 +1,25 @@
 # Learning log
 
+## Di-8-12-2026
+
+### Toegankelijkheid oefening
+
+Ik heb in de les de oefening voor toegankelijkheid gedaan. Deze oefening hielp ook om te kijken hoeveel ik al wist, en ik merk dat ik steeds meer kennis krijg van het vak, en hoe ik code kan toepassen.
+Het ging vooral over code fixen, en dat ging opzich wel.
+
+![alt text](fotos/toegankelijkheid_code.png)
+
+## Ma-7-12-2026
+
+### Bi weekly
+
+Ik heb voor de bi-weekly weer de opdracht gedaan waarbij we vragen moeten stellen, en onderzoeks methodes moeten bedenken.
+Dit keer konden we de vragen wat makkelijker bedenken. Het ging over vrijheid van informatie, en of we voor mis informatie moeten worden beschermd.
+
+![alt text](fotos/bi_weekly_week2_vragen.jpeg)
+
+![alt text](fotos/bi_weekly_week2_onderzoek.jpeg)
+
 ## Zo-6-12-2026
 
 Ik ben vooral puntjes op de I gaan zetten.
@@ -23,27 +43,42 @@ Ik probeer het voornamelijk simpel te houden, zodat ik gewoon een goede basis he
 
 Ik heb feedback gekregen over mijn website van Barbara, en ik ga wat veranderingen maken.
 Ik moest ook nog aan Vasilis vragen of mijn navigatie tussen light en dark mode wel mag of niet.
-(voeg fotos toe van tot nu)
-(voeg fotos van schets voorbeelden toe)
 
 Ik heb ook nog feedback gekregen van Vasilis
 Het werd me toch aangeraden om het op 1 pagina te houden, zodat de structuur goed zit, aangezien alles nu een beetje kapot is.
 Ik moet het op 1 pagina houden, en de dark en light mode gebruiken van css en niet van javascript.
 
+_Wat ik tot nu toe heb_
+
+![alt text](<fotos/darkmode home_01.png>)
+
+![alt text](fotos/darkmode_game01.png)
+
+![alt text](fotos/lightmode_home01.png)
+
+![alt text](fotos/lightmode_teken_01.gif)
+
 ## Do-3-12-2026
 
-Ik heb geprobeerd een grid toe te voegen, en @media te gebruiken, maar er lijkt toch iets mis te gaan. Ik heb wel al mijn Css opgeschoond.
-Huiswerk gedaan. (voeg resultaten toe desnoods van feedback hier boven)
+Ik heb geprobeerd een grid toe te voegen, en @media te gebruiken, maar er lijkt toch iets mis te gaan, want het gaat niet zo als dat ik in de les heb geleerd. Ik heb wel al mijn CSS opgeschoond, zodat het meer overzichtelijk is.
 
 ## Wo-2-12-2026
 
-Grid geleerd in practicum
-(voeg resultaten toe)
+### Grid practicum
+
+Ik heb in de les grids gemaakt, en geoefend. Deze keer hebben we ze responsive gemaakt. Ik merkte dat ik het al beter begreep dan eerst. Ik heb nu ook het gevoel dat ik het zelf kan op mijn eigen website.
+
+_Dit zijn twee van de grid opdrachten die ik heb gedaan_
+
+![alt text](fotos/grid_responsive.png)
 
 ## Di-1-12-2026
 
-Practicum gevolgt over formulieren
-(voeg resultaten toe)
+### Formulier practicum
+
+Ik heb in de les het practicum gedaan voor formulieren. Ik weet nu ook hoe ik een caret-color kan veranderen, en hoe ik een outline kan toevoegen. Ik ga kijken of ik dit ook kan toevoegen aan mijn eigen website.
+
+![alt text](fotos/formulier_oefening.png)
 
 ## Ma-30-11-2026
 
