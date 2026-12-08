@@ -33,6 +33,7 @@ html {
   --header: light-dark(hotpink, yellow);
   --text: light-dark(white, white);
   --link: light-dark(white, yellow);
+  --button: light-dark(white, blue);
   --achtergrond: light-dark(
     linear-gradient(darkred, indigo),
     linear-gradient(indigo, pink)
@@ -94,7 +95,11 @@ body {
     text-align: left;
     justify-self: center;
     color: var(--text);
-  }
+    @media (width < 38em) {
+      font-size: 1.5em;
+        margin-left: 2em;
+      }
+  
 }
 
 /**************************
@@ -137,6 +142,7 @@ main {
       margin: 1em;
       border-radius: 10px;
       box-shadow: 10px 10px 10px rgba(0 0 0 / 0.25);
+
       @media (width < 38em) {
         width: 80vw;
         height: 80vw;
@@ -147,14 +153,24 @@ main {
       margin-right: 2em;
       padding: 0;
       object-fit: contain;
+
       @media (width < 38em) {
         width: 80vw;
-        height: 80vw;
       }
     }
     video:nth-of-type(1) {
       margin-left: 2em;
+      @media (width < 38em) {
+        margin-left: 0.5em;
+      }
     }
+  }
+  ul:focus,
+  li:focus,
+  video:focus,
+  img:focus {
+    outline: 0.2em dashed var(--highlight-invalid);
+    outline-offset: 0.2em;
   }
 }
 
@@ -172,13 +188,13 @@ footer {
     scale: 3/2 2s;
     color: var(--link);
     text-decoration: underline overline;
-    @media (width < 38em) {
-      justify-self: end;
-    }
   }
   li {
     list-style-type: none;
     margin: 1em;
+    @media (width < 38em) {
+      justify-self: end;
+    }
   }
   li > a:hover {
     color: var(--bg-valid);
@@ -249,10 +265,16 @@ footer {
   button {
     background: var(--highlight-invalid);
     border: solid var(--highlight-invalid);
+    border-left-width: 1em;
+    border-right-width: 1em;
+    outline-offset: 0.2em;
     border-radius: 10px;
+    @media (width < 38em) {
+      margin-left: 350px;
+    }
   }
   button:hover {
-    background: var(--bg-invalid);
-    border: solid var(--bg-invalid);
+    outline: 0.2em solid var(--bg-invalid);
+    color: var(--button);
   }
 }
