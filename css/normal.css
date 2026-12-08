@@ -129,7 +129,7 @@ main {
   ul {
     display: flex;
 
-    align-items:;
+    
     left: 5em;
     overflow: auto;
     li {
