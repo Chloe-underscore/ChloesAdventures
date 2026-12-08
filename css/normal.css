@@ -85,25 +85,15 @@ body {
     color: var(--header);
     text-shadow: 0.1em 0.1em 0.1em blue;
     text-align: center;
-    margin: 1em;
+    margin: 2em;
   }
   p {
     font-family: "grityleBlack", sans-serif;
     max-width: 50em;
+    margin-bottom: 2em;
     text-align: left;
     justify-self: center;
-    margin: 1em;
-    margin-bottom: 3em;
     color: var(--text);
-  }
-
-  h1,
-  h2,
-  img,
-  p:focus-visible {
-    /* outline: 3px solid var(--highlight-valid); */
-    outline: hidden;
-    /* outline-offset: 4px; */
   }
 }
 
@@ -133,11 +123,10 @@ main {
 
   ul {
     display: flex;
-    position: sticky;
+
+    align-items:;
     left: 5em;
     overflow: auto;
-    scroll-snap-type: mandatory;
-    scroll-behavior: inherit;
     li {
       list-style-type: none;
     }
@@ -147,83 +136,24 @@ main {
       object-fit: cover;
       margin: 1em;
       border-radius: 10px;
+      box-shadow: 10px 10px 10px rgba(0 0 0 / 0.25);
+      @media (width < 38em) {
+        width: 80vw;
+        height: 80vw;
+      }
     }
     video {
       width: 50vw;
-      height: 50vw;
-      margin-right: 10em;
+      margin-right: 2em;
+      padding: 0;
       object-fit: contain;
+      @media (width < 38em) {
+        width: 80vw;
+        height: 80vw;
+      }
     }
     video:nth-of-type(1) {
-      margin-left: 5em;
-    }
-  }
-  @media (width < 110em) {
-    img {
-      max-width: 50vw;
-      max-height: 50vw;
-    }
-    video {
-      max-width: 50vw;
-      max-height: 50vw;
-    }
-    h1,
-    h2,
-    .nav,
-    p {
-      font-size: 2em;
-    }
-  }
-  @media (width < 50em) {
-    img {
-      max-width: 50vw;
-      max-height: 50vw;
-    }
-    video {
-      max-width: 50vw;
-      max-height: 50vw;
-    }
-    h1,
-    h2,
-    .nav,
-    p {
-      font-size: 2em;
-    }
-  }
-  @media (width < 40em) {
-    img {
-      max-width: 100vw;
-      max-height: 100vw;
-    }
-    video {
-      max-width: 100vw;
-      max-height: 100vw;
-    }
-    h2 {
-      font-size: 2em;
-    }
-    h1,
-    .nav,
-    p {
-      font-size: 1em;
-    }
-  }
-  @media (width < 10em) {
-    img {
-      max-width: 80vw;
-      max-height: 80vw;
-    }
-    video {
-      max-width: 80vw;
-      max-height: 80vw;
-    }
-    h2 {
-      font-size: 2em;
-    }
-    h1,
-    .nav,
-    p {
-      font-size: 1em;
+      margin-left: 2em;
     }
   }
 }
@@ -242,6 +172,9 @@ footer {
     scale: 3/2 2s;
     color: var(--link);
     text-decoration: underline overline;
+    @media (width < 38em) {
+      justify-self: end;
+    }
   }
   li {
     list-style-type: none;
