@@ -9,6 +9,13 @@ Het ging vooral over code fixen, en dat ging opzich wel.
 
 ![alt text](fotos/toegankelijkheid_code.png)
 
+### mijn website tot nu toe
+
+Ik heb tot nu toe mijn website zo aangepast dat het er nu zo uitziet.
+(ik was vergeten het resultaat te laten zien op zondag)
+
+<video controls src="videos/responsive_website_opnieuwbegonnen.mp4" title="Website tot nu toe"></video>
+
 ## Ma-7-12-2026
 
 ### Bi weekly
