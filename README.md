@@ -14,7 +14,7 @@ Het ging vooral over code fixen, en dat ging opzich wel.
 Ik heb tot nu toe mijn website zo aangepast dat het er nu zo uitziet.
 (ik was vergeten het resultaat te laten zien op zondag)
 
-<video controls src="videos/responsive_website_opnieuwbegonnen.mp4" title="Website tot nu toe"></video>
+<video controls src="videos/responsive_website_opnieuwbegonnen.mp4" title="title"></video>
 
 ## Ma-7-12-2026
 
