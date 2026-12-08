@@ -12,9 +12,9 @@ Het ging vooral over code fixen, en dat ging opzich wel.
 ### mijn website tot nu toe
 
 Ik heb tot nu toe mijn website zo aangepast dat het er nu zo uitziet.
-(ik was vergeten het resultaat te laten zien op zondag)
+Ik heb de @media weer opniew gedaan, en ik heb ervoor gezorgd dat de buttons, en links mee verschuiven. Ik heb dit gedaan, omdat ik dacht dat het fijner is om te klikken op een telefoon.
 
-<video controls src="videos/responsive_website_opnieuwbegonnen.mp4" title="title"></video>
+![alt text](fotos/website_responsive.gif)
 
 ## Ma-7-12-2026
 
@@ -33,6 +33,8 @@ Ik ben vooral puntjes op de I gaan zetten.
 Ik heb een focus state toegevoegd, zodat mensen de tekst kunnen lezen, en ik heb @media toegevoegd om het responsive te maken (dit is nog een work in progress).
 Ik ben ook alvast gaan kijken naar HTML checker.
 Ik heb daarin ook al mijn fouten gefixed.
+
+![alt text](fotos/website_scroll_simple.gif)
 
 1. img was dicht (/img)
 2. spaties in mijn afbeelding namen weggehaald
