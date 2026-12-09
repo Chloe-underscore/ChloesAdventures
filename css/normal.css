@@ -71,6 +71,7 @@ body {
   grid-template-rows: repeat(4, max-content);
   grid-template-areas: "header" "main" "footer";
   background-image: var(--achtergrond);
+  justify-content: center;
 
   h1 {
     font-family: "atop", sans-serif;
@@ -97,6 +98,7 @@ body {
     color: var(--text);
     @media (width < 38em) {
       font-size: 1.5em;
+      justify-self: center;
     }
   }
 }
@@ -142,8 +144,8 @@ main {
       box-shadow: 10px 10px 10px rgba(0 0 0 / 0.25);
 
       @media (width < 38em) {
-        width: 60vw;
-        height: 60vw;
+        width: 50vw;
+        height: 50vw;
       }
     }
     video {
