@@ -1,5 +1,16 @@
 # Learning log
 
+### wo-9-12-2026
+
+Ik heb feedback gekregen in de les over mijn pagina.
+Ik moet voor nu vooral puntjes op de I zetten.
+
+1. h2, en p aan de linker kant beginnen.
+2. h2, en p zelfde afstand plaatsen van de rand, en gelijk maken met de foto's en video's.
+3. video border-radius toevoegen, zodat het het zelfde is als foto's.
+
+Ik ga zelf ook nog een dark en light mode label toevoegen, zodat je makkelijker kan switchen tussen dark en light mode.
+
 ## Di-8-12-2026
 
 ### Toegankelijkheid oefening
