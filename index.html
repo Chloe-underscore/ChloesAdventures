@@ -25,6 +25,8 @@
           <lable><input type="radio" name="theme" value="dark" />donker</lable>
         </form>
 
+        <a href="#img">Direct naar de plaatjes</a>
+
         <img
           src="fotos/zelfportret_25_11_2026_21jr.png"
           alt="digitaal zelf portret getekend"
@@ -40,7 +42,7 @@
           tekenen.&shy; Dit zijn al een paar van mijn tekeningen over de jaren
           heen.
         </p>
-        <ul>
+        <ul id="img">
           <li>
             <img
               src="fotos/Tanya_OC_BackPose_start_18-06-2026_End21-06-2026_20jr.png"
@@ -165,6 +167,7 @@
               />
               Je browser support geen HTML video.
             </video>
+            <a href="#form">Direct naar het formulier</a>
           </li>
           <li>
             <video autoplay muted loop playsinline width="400" controls>
@@ -188,7 +191,7 @@
     </main>
 
     <footer>
-      <form action="https://api.web3forms.com/submit" method="POST">
+      <form id="form" action="https://api.web3forms.com/submit" method="POST">
         <input
           type="hidden"
           name="access_key"

@@ -27,12 +27,16 @@
 /**************************
 * MARK: Custom properties
 **************************/
+html {
+  scroll-behavior: smooth;
+}
 
 html {
   color-scheme: light dark;
   --header: light-dark(hotpink, yellow);
   --text: light-dark(white, white);
   --link: light-dark(white, yellow);
+  --skiplink: light-dark(deeppink, yellow);
   --button: light-dark(white, skyblue);
   --achtergrond: light-dark(
     linear-gradient(darkred, indigo),
@@ -65,6 +69,25 @@ html:has([value="dark"]:checked) {
 }
 
 body {
+  a:nth-of-type(1) {
+    position: fixed;
+    z-index: 2;
+    left: 999em;
+    top: 0em;
+    &:focus {
+      font-family: "atop", sans-serif;
+      color: var(--text);
+      background-color: rgb(0 0 0 / 75%);
+      border-radius: 10px;
+      left: 0;
+      top: 3em;
+      align-self: center;
+      font-size: 2em;
+      outline: 0.2em dashed var(--skiplink);
+      text-decoration: none;
+    }
+  }
+
   display: grid;
   gap: 1em;
   grid-template-columns: repeat(1, 1fr);
@@ -114,7 +137,7 @@ header {
   }
   form {
     justify-self: center;
-    font-family: "atop";
+    font-family: "atop", sans-serif;
     color: var(--text);
   }
 }
@@ -185,12 +208,12 @@ main {
 **************************/
 
 footer {
-  font-family: "grityleblack";
+  font-family: "grityleblack", sans-serif;
   grid-area: footer;
   justify-self: center;
 
   li > a {
-    font-family: "atop";
+    font-family: "atop", sans-serif;
     font-weight: 100;
     scale: 3/2 2s;
     color: var(--link);
@@ -235,6 +258,7 @@ footer {
     border: 1px dashed var(--highlight-invalid);
     border-radius: 10px;
   }
+  li:focus,
   input:focus,
   textarea:focus,
   button:focus {
@@ -268,7 +292,7 @@ footer {
     border-radius: 5px;
   }
   button {
-    font-family: "grityleblack";
+    font-family: "grityleblack", sans-serif;
     display: grid;
     background: var(--highlight-invalid);
     border: dashed var(--highlight-invalid);

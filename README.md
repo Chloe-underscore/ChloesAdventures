@@ -1,6 +1,34 @@
 # Learning log
 
+### Do-10-12-2026
+
+### Aanpassingen / problemen
+
+Ik heb aanpassingen gemaakt aan mijn website alleen is er een probleem met de skip link.
+Ik heb het kunnen toevoegen, maar ik spreek de a element aan waardoor het (Random) linkje ook in een skip link is veranderd. Ik het niet kunnen vinden hoe ik dit kan oplossen, dus voor nu heb ik het gelaten en ben door gegaan met de rest.
+
+1. skiplink toegevoegd.
+2. responive gemaakt (op basis van feedback).
+3. h2, p, img, video elementen gestructueerd op een nette manier.
+4. border radius toegevoegd aan video's
+
+Dit is mijn website tot nu toe:
+
+![alt text](fotos/website_lightmode_totnutoe_01.gif)
+
+![alt text](fotos/website_darkmode_focusstate_totnutoe_01.gif)
+
+![alt text](fotos/website_darkmode_responsive_totnutoe_01.gif)
+
+### Aanpassingen + check list afmaken
+
+Ik ga nog aanpassingen maken die ik als feedback heb gekregen, en ik ga nog WCAG checklist af, om te checken of ik nog wat mis.
+
+Sommige dingen ga ik laten ( bijvoorbeeld video niet automatisch laten afspelen), omdat het onhandig is voor mijn website, en wat ik wil laten zien aan de gebruiker.
+
 ### wo-9-12-2026
+
+### Feedack
 
 Ik heb feedback gekregen in de les over mijn pagina.
 Ik moet voor nu vooral puntjes op de I zetten.
@@ -8,6 +36,9 @@ Ik moet voor nu vooral puntjes op de I zetten.
 1. h2, en p aan de linker kant beginnen.
 2. h2, en p zelfde afstand plaatsen van de rand, en gelijk maken met de foto's en video's.
 3. video border-radius toevoegen, zodat het het zelfde is als foto's.
+
+Ik heb ook nog feedback geregen van Sanne dat ik beter eerst klein kan beginnen en dan groot. (@media).
+Ik was dit eerst andersom aan het doen, dus dat ga ik ook aanpassen.
 
 Ik ga zelf ook nog een dark en light mode label toevoegen, zodat je makkelijker kan switchen tussen dark en light mode.
 
