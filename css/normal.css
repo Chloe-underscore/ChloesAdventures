@@ -243,7 +243,7 @@ footer {
   }
   label:has(input[type="checkbox"]) {
     display: flex;
-    /* zo zit de checkbow onder elkaar */
+    /* zo zit de checkbox onder elkaar */
   }
   textarea {
     field-sizing: content;
