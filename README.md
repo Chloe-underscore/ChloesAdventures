@@ -7,6 +7,8 @@
 Ik heb aanpassingen gemaakt aan mijn website alleen is er een probleem met de skip link.
 Ik heb het kunnen toevoegen, maar ik spreek de a element aan waardoor het (Random) linkje ook in een skip link is veranderd. Ik het niet kunnen vinden hoe ik dit kan oplossen, dus voor nu heb ik het gelaten en ben door gegaan met de rest.
 
+Ik heb twee skip links toegevoegd, omdat als je bij de video's aankomt, je steeds door alle video's heeb moet, en nu kan je gelijk skippen naar het formulier.
+
 1. skiplink toegevoegd.
 2. responive gemaakt (op basis van feedback).
 3. h2, p, img, video elementen gestructueerd op een nette manier.
