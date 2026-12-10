@@ -95,14 +95,15 @@ _Dit zijn twee van de grid opdrachten die ik heb gedaan_
 ![alt text](fotos/grid_responsive.png)
 
 _Links_
-**Oefening3**
-https://codepen.io/editor/Chloe-underscore/pen/01a23734-24cf-763e-b49a-3916dc8f50ad
+
+**Oefening1**
+https://codepen.io/editor/Chloe-underscore/pen/01a236e3-0742-768b-8ba1-6626bf3940ab
 
 **Oefening2**
 https://codepen.io/editor/Chloe-underscore/pen/01a2370d-a27d-75dc-9160-6ebafd2bc549
 
-**Oefening1**
-https://codepen.io/editor/Chloe-underscore/pen/01a236e3-0742-768b-8ba1-6626bf3940ab
+**Oefening3**
+https://codepen.io/editor/Chloe-underscore/pen/01a23734-24cf-763e-b49a-3916dc8f50ad
 
 ## Di-1-12-2026
 
