@@ -17,6 +17,8 @@ Ik ga zelf ook nog een dark en light mode label toevoegen, zodat je makkelijker 
 
 Ik heb in de les de oefening voor toegankelijkheid gedaan. Deze oefening hielp ook om te kijken hoeveel ik al wist, en ik merk dat ik steeds meer kennis krijg van het vak, en hoe ik code kan toepassen.
 Het ging vooral over code fixen, en dat ging opzich wel.
+_link_
+https://codepen.io/editor/Chloe-underscore/pen/01a255c2-04e0-725a-9d80-87178b75efc0
 
 ![alt text](fotos/toegankelijkheid_code.png)
 
@@ -92,6 +94,16 @@ _Dit zijn twee van de grid opdrachten die ik heb gedaan_
 
 ![alt text](fotos/grid_responsive.png)
 
+_Links_
+**Oefening3**
+https://codepen.io/editor/Chloe-underscore/pen/01a23734-24cf-763e-b49a-3916dc8f50ad
+
+**Oefening2**
+https://codepen.io/editor/Chloe-underscore/pen/01a2370d-a27d-75dc-9160-6ebafd2bc549
+
+**Oefening1**
+https://codepen.io/editor/Chloe-underscore/pen/01a236e3-0742-768b-8ba1-6626bf3940ab
+
 ## Di-1-12-2026
 
 ### Formulier practicum
@@ -99,6 +111,9 @@ _Dit zijn twee van de grid opdrachten die ik heb gedaan_
 Ik heb in de les het practicum gedaan voor formulieren. Ik weet nu ook hoe ik een caret-color kan veranderen, en hoe ik een outline kan toevoegen. Ik ga kijken of ik dit ook kan toevoegen aan mijn eigen website.
 
 ![alt text](fotos/formulier_oefening.png)
+
+_link_
+https://codepen.io/editor/Chloe-underscore/pen/01a231b3-d501-7b92-a592-60261bebcde2
 
 ## Ma-30-11-2026
 
@@ -271,6 +286,9 @@ Ik wist al van custom properties, maar nu weet ik ook over verschillende variant
 
 ![alt text](fotos/gradients_oefening.png)
 
+_link_
+https://codepen.io/editor/Chloe-underscore/pen/01a1eef1-f747-76e3-9273-4e273ea2f0aa
+
 ## Di-17-11-2026
 
 Ik heb de oefening voor ligh_dark mode gedaan. (Ik was hiervoor aanwezig in de les om het te doen).
@@ -281,6 +299,9 @@ _LightMode_
 
 _DarkMode_
 ![alt text](fotos/dark_mode.png)
+
+_link_
+https://codepen.io/editor/Chloe-underscore/pen/01a1e9ae-f3ae-720e-94e9-219991360777
 
 ## Ma-16-11-2026
 
