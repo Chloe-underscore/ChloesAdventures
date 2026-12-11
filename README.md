@@ -1,5 +1,12 @@
 # Learning log
 
+## Vr-11-12-2026
+
+### oplossing
+
+Ik heb een stand up in de les gedaan, en toen heb ik mijn probleem met de skiplink aangegeven.
+Mats heeft mij kunnen helpen. Hij zei dat ik een class moest geven aan de a elementen. Ik heb dit gedaan, en nu is het probleem opgelost.
+
 ### Do-10-12-2026
 
 ### Aanpassingen / problemen
