@@ -1,6 +1,39 @@
 # Learning log
 
+## Wo-16-12-2026
+
+### variable font practicum
+
+### song tekst oefening.
+
+Ik ben verder gaan werken aan
+
+## Di-15-12-2026
+
+### practicum fonts
+
+Ik heb de practicum van sprint 0 weer opnieuw gedaan. Ik merkte dat ik de code beter wist. Ik merkte dat in intuïtief al een beetje wist wat ik moest doen.
+
+Ik heb de oefeningen vanaf oefening 1 gevolgd, en ben tot oefening 3 gekomen, waar ik heb geprobeerd om mezlef uit te dagen, met een nieuwe oefening waarvan ik eerst van twijfelde.
+
+(foto van ijsbeer oefening)
+
+## Ma-14-12-2026
+
+### Songtekst
+
+Ik heb het liedje cannonball gekozen van the breeders
+ik heb alvast wat schetsen gemaakt voor het liedje.
+
+(fotos van schetsen van het liedje)
+
 ## Vr-11-12-2026
+
+### feedback
+
+Ik heb feedback gekregen over mijn website. Ik moet nog voor mijzelf de screenreader beter snappen, zodat ik makkelijker kan navigeren. De rest zag er prima uit.
+
+(foto van feedback)
 
 ### oplossing
 
