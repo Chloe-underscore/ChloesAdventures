@@ -4,9 +4,20 @@
 
 ### variable font practicum
 
-### song tekst oefening.
+### Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.
 
-Ik ben verder gaan werken aan
+Hierdoor is je werk geordend, en overzichtelijk voor jezelf, en de bezoeker. De bezoeker zou de ontwerper ook sneller herkennen als je grids vaker, en consistend toepast.
+
+### Noem drie manieren om chaos in je ontwerp te voorkomen.
+
+1. hierarchie
+2. grids
+3. balans
+
+### Hoeveel gekkigheid moet er in je werk zitten?
+
+Ik denk zo veel je zelf wilt, zolang je goed kan uitleggen waarom je iets doet.
+Het moet ook kunnen passen bij wat je wilt laten zien.
 
 ## Di-15-12-2026
 
