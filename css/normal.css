@@ -112,6 +112,10 @@ body {
     text-align: start;
     margin-left: 0.3em;
     margin-bottom: 0.5em;
+    @media (height > 30em) and (width > 50em) {
+      max-width: 60vw;
+      justify-self: center;
+    }
   }
   p {
     font-family: "grityleBlack", sans-serif;
@@ -120,6 +124,10 @@ body {
     margin-left: 0.5em;
     text-align: inherit;
     color: var(--text);
+    @media (height > 30em) and (width > 50em) {
+      max-width: 60vw;
+      justify-self: center;
+    }
   }
 }
 
@@ -223,6 +231,9 @@ footer {
     list-style-type: none;
     margin: 1em;
     justify-self: end;
+    @media (height > 30em) and (width > 50em) {
+      justify-self: start;
+    }
   }
   li > a:hover {
     color: var(--bg-valid);
@@ -238,7 +249,7 @@ footer {
   label {
     display: grid;
     /* zo zit alles onder elkaar */
-    gap: 0.25em;
+    gap: 0.5em;
     margin-block-end: 1em;
   }
   label:has(input[type="checkbox"]) {
@@ -301,6 +312,9 @@ footer {
     outline-offset: 0.2em;
     border-radius: 10px;
     justify-self: end;
+    @media (height > 30em) and (width > 50em) {
+      justify-self: start;
+    }
   }
   button:hover {
     outline: 0.2em dashed var(--button);

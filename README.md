@@ -1,5 +1,24 @@
 # Learning log
 
+## Ma-28-12-2026
+
+### Process
+
+Ik heb de feedback die ik heb gekregen over mijn website verwerkt.
+
+1. Ik heb de tekst gecentreerd.
+   (gif van text centreren)
+2. Ik heb mijn link, en button zo aangepast dat ze mee bewegen als het scherm groter of kleiner wordt.
+   (gif van buttons en links)
+
+## Vr-17-12-2026
+
+### Feedback
+
+Ik heb feedback gekregen over mijn huidige website. Wat ik heb gemaakt is al goed, en veel beter dan waar ik eerst begon. Ik moet alleen nog kleine aanpassingen maken, zoals de tekst centreren als het beeld groter wordt, want anders wordt de tekst te lang.
+
+Ik ga ook nog werken aan mijn tekst voor de muziek die ik heb gekozen.
+
 ## Wo-16-12-2026
 
 ### variable font practicum
@@ -27,7 +46,7 @@ Ik heb de practicum van sprint 0 weer opnieuw gedaan. Ik merkte dat ik de code b
 
 Ik heb de oefeningen vanaf oefening 1 gevolgd, en ben tot oefening 3 gekomen, waar ik heb geprobeerd om mezlef uit te dagen, met een nieuwe oefening waarvan ik eerst van twijfelde.
 
-(foto van ijsbeer oefening)
+![alt text](fotos/oefening_3_ijsbeer.png)
 
 ## Ma-14-12-2026
 
@@ -50,6 +69,16 @@ Ik heb feedback gekregen over mijn website. Ik moet nog voor mijzelf de screenre
 
 Ik heb een stand up in de les gedaan, en toen heb ik mijn probleem met de skiplink aangegeven.
 Mats heeft mij kunnen helpen. Hij zei dat ik een class moest geven aan de a elementen. Ik heb dit gedaan, en nu is het probleem opgelost.
+
+### Retrospect 2
+
+Ik heb de 2e retrospect gedaan. Ik ben opnieuw begonnen, en heb het simpeler gehouden. Ik heb hierdoor ook het gevoel dat het beter gaat, en dat ik er makkelijker op kan bouwen, en kan toevoegen.
+
+![alt text](fotos/retrospect_2_1.jpeg)
+
+![alt text](fotos/retrospect_2_2.jpeg)
+
+![alt text](fotos/retrospect_2_3.jpeg)
 
 ### Do-10-12-2026
 
@@ -233,6 +262,17 @@ Ik denk wel nog te groot, en moet dus op letten dat het niet te lastig wordt.
 Ik denk nu te groot, en moet proberen meer te focusen op interactie.
 Ik ga zelf nog opniew schetsen maken, en kijken hoe ik mijn website meer gebruikelijk kan maken, en interactief op een haalbare manier.
 ![alt text](fotos/feedback_sprint1.png)
+
+### Retrospect 1
+
+Ik heb in de les de opdrachten gemaakt voor de retrospect.
+Tot nu toe gaat het een beetje stroef. Mijn verwachtingen zijn erg hoog.
+
+![alt text](fotos/retrospect_1_1.jpeg)
+
+![alt text](fotos/retrospect_1_2.jpeg)
+
+![alt text](fotos/retrospect_1_3.jpeg)
 
 ## Do-26-11-2026'
 
