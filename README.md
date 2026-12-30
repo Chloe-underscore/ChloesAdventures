@@ -19,6 +19,8 @@ Ik heb feedback gekregen over mijn huidige website. Wat ik heb gemaakt is al goe
 
 Ik ga ook nog werken aan mijn tekst voor de muziek die ik heb gekozen.
 
+![alt text](fotos/feedback_sprint3.png)
+
 ## Wo-16-12-2026
 
 ### variable font practicum
@@ -55,7 +57,9 @@ Ik heb de oefeningen vanaf oefening 1 gevolgd, en ben tot oefening 3 gekomen, wa
 Ik heb het liedje cannonball gekozen van the breeders
 ik heb alvast wat schetsen gemaakt voor het liedje.
 
-(fotos van schetsen van het liedje)
+![alt text](fotos/song_1.jpeg)
+
+![alt text](fotos/song_2.jpeg)
 
 ## Vr-11-12-2026
 
@@ -63,7 +67,7 @@ ik heb alvast wat schetsen gemaakt voor het liedje.
 
 Ik heb feedback gekregen over mijn website. Ik moet nog voor mijzelf de screenreader beter snappen, zodat ik makkelijker kan navigeren. De rest zag er prima uit.
 
-(foto van feedback)
+![alt text](fotos/feedback_sprint2.png)
 
 ### oplossing
 
